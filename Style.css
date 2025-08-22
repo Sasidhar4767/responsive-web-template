@@ -1,0 +1,92 @@
+html, body, div, span, applet, object, iframe, h1, h2, h3, h4, h5, h6, p, blockquote, pre, a, abbr, acronym, address, big, cite, code, del, dfn, em, img, ins, kbd, q, s, samp, small, strike, strong, sub, sup, tt, var, b, u, i, center, dl, dt, dd, ol, ul, li, fieldset, form, label, legend, table, caption, tbody, tfoot, thead, tr, th, td, article, aside, canvas, details, embed, figure, figcaption, footer, header, hgroup, menu, nav, output, ruby, section, summary, time, mark, audio, video { margin: 0; padding: 0; border: 0; font-size: 100%; font: inherit; vertical-align: baseline; } /* HTML5 display-role reset for older browsers */ article, aside, details, figcaption, figure, footer, header, hgroup, menu, nav, section { display: block; } body { line-height: 1; } ol, ul { list-style: none; } blockquote, q { quotes: none; } blockquote:before, blockquote:after, q:before, q:after { content: ''; content: none; } table { border-collapse: collapse; border-spacing: 0; }
+
+img{
+    max-width: 100%;
+}
+
+#wrapper{
+    max-width: 1600px;
+    font-size: 18px;
+}
+
+header{
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    padding: 20px;
+}
+
+#headerLeft h1{
+    font-size: large;
+    letter-spacing: 2px;  
+}
+#headerLeft span{font-weight: bold;}
+#headerRight{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 30px;
+}
+#mobileMenu{display: none; max-height: 30px;}
+#mobileMenu img{ max-height: 25px;}
+#banner {
+  background: url(Images/image.png) no-repeat center center;
+  background-size: cover;      
+  display: flex;
+  justify-content: center;     
+  align-items: center;         
+  height: 400px;          
+  color: white;
+}
+
+#banner h1 {font-size: 35px;}
+
+#banner h1 span {
+  background-color: rgb(51, 51, 51);
+  padding: 5px;
+}
+#project,#about,#contact,#map{ padding: 20px 30px;}
+#aboutTop h2,#project h2,#contact h2{ font-size: 25px; font-weight: bold;}
+#aboutTop p,#projectPara,#contact p{ padding: 15px 0px; }
+
+
+#projectCards{display: flex; gap: 20px; flex-wrap: wrap; }
+.cards{width: calc(25% - 3*20px/4); height: 200px; display: flex; align-items: start; justify-content: start;}
+.cards p{background-color: rgba(24, 23, 23,1); color: #fff; padding: 12px; }
+
+.SHome1{background: url(Images/SHome1.jpg) no-repeat center/cover;  }
+.BHome2{background: url(Images/BHouse1.jpg) no-repeat center/cover; }
+.RHome3{ background: url(Images/Rhouse3.jpg) no-repeat center/cover; }
+.BHome4{ background: url(Images/Rhouse3.jpg) no-repeat center/cover; }
+
+#aboutCards{display: flex;  flex-wrap: wrap; align-items: center; justify-content: center; gap: 20px;}
+.cardAbout{width: calc(25% - 3*20px/4); }
+.cardAbout h3{font-size: 18px; font-weight: 550; padding: 20px 0 5px; }
+.cardAbout h4{font-size: 17px;  padding: 7px 0 10px; color: #a57e7e; }
+.cardAbout a{text-decoration: none; background-color: #f1f1f1; color: black; width: 90%; margin: 10px 0; display: inline-block; padding: 10px 10px;} 
+.cardAbout a:hover{background-color: #c5c4c4;}
+form input{width: 97%; padding: 10px; margin: 10px 0;}
+form button{padding: 10px; background-color: black; color: #fff; border: none; margin: 20px 0;}
+
+footer{background-color: black; color: #fff; padding: 15px;  margin: auto;}
+
+@media only screen and (max-width: 991px) {
+   .cardAbout,.cards{width: calc(50% - 1*20px/2);}
+
+}
+
+
+@media only screen and (max-width:540px) {
+    
+    #headerFontIcons {flex-direction: column;padding: 5px 10px;}
+    #mobileMenu{display: block;}
+    #headerRight p{display: none;}
+    header{padding: 20px;}
+    .cardAbout{width: 100%;}
+    .cards{width: 100%; height: 190px;}
+    #banner { height: 300px; }
+    header, #project , #about , #contact,#map{padding: 15px;}
+    #projectCards{ gap: 15px;}
+    form input{width: 90%;}
+
+    
+}
